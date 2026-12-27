@@ -1,0 +1,10 @@
+# chave do painel, banco e fotos: nunca publicar
+config.php
+*.sqlite*
+public/uploads/*
+!public/uploads/.htaccess
+node_modules/
+publicar/
+previa/
+estatico/
+.env
